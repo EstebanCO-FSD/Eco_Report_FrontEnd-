@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pantalla de Bienvenida - Reportes de Contaminación</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-light d-flex align-items-center" style="min-height: 100vh;">
+    <div class="container text-center">
+        <div class="card shadow-lg p-4 rounded-4">
+            <div class="card-body">
+                <h1 class="mb-3">EcoReport Bogotá 🌍</h1>
+                <p class="lead">
+                    Bienvenido a la plataforma de <strong>reportes de fuentes de contaminación</strong> en Bogotá.<br>
+                    Aquí podrás <b>crear reportes ciudadanos</b> para registrar focos de contaminación<br>
+                    y también <b>consultar los reportes existentes</b>.
+                </p>
+                <hr>
+                <div class="d-grid gap-3 d-md-flex justify-content-center mt-4">
+                    <a href="#" id="btnCrear" class="btn btn-success btn-lg px-4 disabled">➕ Crear Reporte</a>
+                    <a href="#" id="btnConsultar" class="btn btn-primary btn-lg px-4 disabled">🔍 Consultar Reportes</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button id="healthBtn" class="btn btn-outline-dark shadow-lg">🔄</button>
+
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1000">
+        <div id="healthToast" class="toast align-items-center text-bg-dark border-0" role="alert">
+            <div class="d-flex">
+                <div class="toast-body" id="toastMessage">
+                    Verificando servidor...
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
